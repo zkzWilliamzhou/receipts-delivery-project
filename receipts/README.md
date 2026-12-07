@@ -93,7 +93,7 @@ Agents report work in prose. Prose has no exit code. Prior-art research found tr
 - [Brainstorm and self-grilling](docs/BRAINSTORM.md)
 - [Plan](docs/PLAN.md), [workflow](docs/WORKFLOW.md), [agent charters](agents/README.md)
 - [Review log](docs/REVIEW_LOG.md) and [architecture review](docs/ARCHITECTURE_REVIEW.html)
-- [Star strategy](docs/STAR_STRATEGY.md) and [installed skills](docs/INSTALLED_SKILLS.md)
+- [Installed skills](docs/INSTALLED_SKILLS.md)
 - [Contributing](CONTRIBUTING.md), [security policy](SECURITY.md)
 
 ## License

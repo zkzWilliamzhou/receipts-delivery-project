@@ -43,8 +43,6 @@ execution, filesystem state and prose into one falsifiable record. See
 
 ## Honest limits
 
-- 105,000 GitHub stars is an aspiration, not a promise.
-  `receipts/docs/STAR_STRATEGY.md` gives the researched odds and a realistic ceiling.
 - The novelty claim is an integration claim, not a claim that any sandbox primitive is new.
 - `unshare` and `advisory` do not contain absolute writes outside the workspace;
   `verify --strict` refuses PASS in those modes and non-strict PASS prints a warning.

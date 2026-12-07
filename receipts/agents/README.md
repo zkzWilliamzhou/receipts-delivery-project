@@ -4,7 +4,7 @@ Nine charters. Two research tracks and one adversarial audit ran as `deep_resear
 
 | # | Agent | Output | Gate |
 |---|---|---|---|
-| 01 | Research | `prior_art_receipts.md`, `github_star_dynamics.md` | Sources cited, uncertainty flagged |
+| 01 | Research | `prior_art_receipts.md` | Sources cited, uncertainty flagged |
 | 02 | Brainstorm | `docs/BRAINSTORM.md` | 14 self-grilling questions, three approaches, anti-goals |
 | 03 | Architect | `docs/DESIGN.md` | Receipt schema, integrity rules, threat boundary |
 | 04 | Test engineer | `tests/test_*.py` | Tests fail for the expected reason before implementation |

@@ -1,0 +1,29 @@
+name: CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: src:.
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pytest
+          if [ -f receipts/requirements.txt ]; then python -m pip install -r receipts/requirements.txt; fi
+          if [ -f receipts/pyproject.toml ] || [ -f receipts/setup.py ]; then python -m pip install -e ./receipts || true; fi
+      - name: Run tests
+        working-directory: receipts
+        run: |
+          python -m compileall -q .
+          if [ -d tests ]; then
+            python -m unittest discover -s tests -t . -q || python -m pytest -q
+          fi

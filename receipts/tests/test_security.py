@@ -20,8 +20,8 @@ class SecurityTests(ReceiptTestCase):
     def test_secret_patterns_are_redacted(self):
         samples = [
             "AKIAIOSFODNN7EXAMPLE",
-            "ghp_abcdefghijklmnopqrstuvwxyz0123456789",
-            "sk-abcdefghijklmnopqrstuvwxyz0123456789",
+            "ghp_EXAMPLE_NOT_A_REAL_TOKEN_0000000000",
+            "sk-EXAMPLE-NOT-A-REAL-TOKEN-0000000000",
             "-----BEGIN PRIVATE KEY-----",
             "password=hunter2",
             "Authorization: Bearer eyJhbGciOiJIUzI1NiJ9",
